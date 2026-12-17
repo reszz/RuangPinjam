@@ -1,6 +1,7 @@
 
 import path from 'path';
 import vue from '@vitejs/plugin-vue';
+import tailwindcss from '@tailwindcss/vite';
 
 
 const SRC_DIR = path.resolve(__dirname, './src');
@@ -11,6 +12,7 @@ export default async () => {
   return  {
     plugins: [
       vue({ template: { compilerOptions: { isCustomElement: (tag) => tag.includes('swiper-') } } }),,
+      tailwindcss(),
 
     ],
     root: SRC_DIR,

@@ -1,1 +1,14 @@
-/* Your app custom styles here */
+@layer theme, base, framework7, components, utilities;
+
+@import "framework7/css/bundle" layer(framework7);
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* Tema warna Academic Indigo & Slate */
+:root {
+  --f7-theme-color: #1D4ED8;
+  --f7-theme-color-rgb: 29, 78, 216;
+  --f7-theme-color-shade: #1E40AF;
+  --f7-theme-color-tint: #3B82F6;
+  --f7-page-bg-color: #F8FAFC;
+}

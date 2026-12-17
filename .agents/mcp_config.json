@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "framework7": {
+      "serverUrl": "https://framework7.io/mcp"
+    },
+    "capacitor": {
+      "serverUrl": "https://capacitor-mcp.capawesome.io/mcp"
+    }
+  }
+}
