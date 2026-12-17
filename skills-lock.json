@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "capacitor-app-development": {
+      "commit": "532e06cad697c7c0cc495424f27a1be7ce6c72f9",
+      "computedHash": "b0415e374544bb1dc9252e181b056d5cc6fa261cf3677fef7c8e8cf1b1854522",
+      "skillPath": "skills/capacitor-app-development/SKILL.md",
+      "source": "capawesome-team/skills",
+      "sourceType": "github"
+    },
+    "capacitor-plugins": {
+      "commit": "532e06cad697c7c0cc495424f27a1be7ce6c72f9",
+      "computedHash": "f94c104fdb0ad65dc84dbe3052ec1266e75f1d65754e8f0529a09b3a61e276b3",
+      "skillPath": "skills/capacitor-plugins/SKILL.md",
+      "source": "capawesome-team/skills",
+      "sourceType": "github"
+    },
+    "capacitor-vue": {
+      "commit": "532e06cad697c7c0cc495424f27a1be7ce6c72f9",
+      "computedHash": "35f77307256ac338375e6beeb994f5ae56036033130b7b275537d4af155d621e",
+      "skillPath": "skills/capacitor-vue/SKILL.md",
+      "source": "capawesome-team/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
