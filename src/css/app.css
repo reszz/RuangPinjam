@@ -4,11 +4,45 @@
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
 
-/* Tema warna Academic Indigo & Slate */
+/* Token Tailwind v4 — Academic Indigo & Slate */
+@theme {
+  --color-brand: #1D4ED8;
+  --color-brand-dark: #1E40AF;
+  --color-brand-soft: #EFF6FF;
+  --color-navy: #0F172A;
+  --color-surface: #F8FAFC;
+  --color-ok: #16A34A;
+  --color-warn: #D97706;
+  --color-danger: #DC2626;
+}
+
+/* Token Framework7 */
 :root {
   --f7-theme-color: #1D4ED8;
   --f7-theme-color-rgb: 29, 78, 216;
   --f7-theme-color-shade: #1E40AF;
   --f7-theme-color-tint: #3B82F6;
   --f7-page-bg-color: #F8FAFC;
+  --f7-navbar-bg-color: #FFFFFF;
+  --f7-navbar-text-color: #0F172A;
+  --f7-tabbar-link-active-color: #1D4ED8;
+  --f7-card-border-radius: 16px;
+  --f7-button-border-radius: 12px;
+}
+
+@layer components {
+  .rp-no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .rp-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .rp-sticky-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: calc(var(--f7-page-toolbar-bottom-offset, var(--f7-tabbar-icons-height, 80px)) + var(--f7-safe-area-bottom, 0px));
+    z-index: 450;
+  }
 }

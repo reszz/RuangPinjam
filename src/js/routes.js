@@ -1,91 +1,86 @@
-
-import HomePage from '../pages/home.vue';
-import AboutPage from '../pages/about.vue';
-import FormPage from '../pages/form.vue';
-import CatalogPage from '../pages/catalog.vue';
-import ProductPage from '../pages/product.vue';
-import SettingsPage from '../pages/settings.vue';
-
-import DynamicRoutePage from '../pages/dynamic-route.vue';
-import RequestAndLoad from '../pages/request-and-load.vue';
+import LoginPage from '../pages/auth/login.vue';
+import BerandaPage from '../pages/peminjam/beranda.vue';
+import FasilitasPage from '../pages/peminjam/fasilitas.vue';
+import FasilitasDetailPage from '../pages/peminjam/fasilitas-detail.vue';
+import KetersediaanPage from '../pages/peminjam/ketersediaan.vue';
+import FormPengajuanPage from '../pages/peminjam/form-pengajuan.vue';
+import JadwalSayaPage from '../pages/peminjam/jadwal-saya.vue';
+import DetailPeminjamanPage from '../pages/peminjam/detail-peminjaman.vue';
+import BuktiQrPage from '../pages/peminjam/bukti-qr.vue';
+import NotifikasiPage from '../pages/peminjam/notifikasi.vue';
+import ProfilPage from '../pages/peminjam/profil.vue';
+import AdminPemantauanPage from '../pages/admin/pemantauan.vue';
+import AdminScanQrPage from '../pages/admin/scan-qr.vue';
 import NotFoundPage from '../pages/404.vue';
 
-var routes = [
+const routes = [
   {
     path: '/',
-    component: HomePage,
+    component: BerandaPage,
   },
   {
-    path: '/about/',
-    component: AboutPage,
+    path: '/login/',
+    component: LoginPage,
   },
   {
-    path: '/form/',
-    component: FormPage,
+    path: '/fasilitas/',
+    component: FasilitasPage,
   },
   {
-    path: '/catalog/',
-    component: CatalogPage,
+    path: '/fasilitas/:id/',
+    component: FasilitasDetailPage,
   },
   {
-    path: '/product/:id/',
-    component: ProductPage,
+    path: '/fasilitas/:id/ketersediaan/',
+    component: KetersediaanPage,
   },
   {
-    path: '/settings/',
-    component: SettingsPage,
-  },
-
-  {
-    path: '/dynamic-route/blog/:blogId/post/:postId/',
-    component: DynamicRoutePage,
+    path: '/ketersediaan/',
+    component: KetersediaanPage,
   },
   {
-    path: '/request-and-load/user/:userId/',
-    async: function ({ router, to, resolve }) {
-      // App instance
-      var app = router.app;
-
-      // Show Preloader
-      app.preloader.show();
-
-      // User ID from request
-      var userId = to.params.userId;
-
-      // Simulate Ajax Request
-      setTimeout(function () {
-        // We got user data from request
-        var user = {
-          firstName: 'Vladimir',
-          lastName: 'Kharlampidi',
-          about: 'Hello, i am creator of Framework7! Hope you like it!',
-          links: [
-            {
-              title: 'Framework7 Website',
-              url: 'http://framework7.io',
-            },
-            {
-              title: 'Framework7 Forum',
-              url: 'http://forum.framework7.io',
-            },
-          ]
-        };
-        // Hide Preloader
-        app.preloader.hide();
-
-        // Resolve route to load page
-        resolve(
-          {
-            component: RequestAndLoad,
-          },
-          {
-            props: {
-              user: user,
-            }
-          }
-        );
-      }, 1000);
-    },
+    path: '/ketersediaan/:fasilitasId/',
+    component: KetersediaanPage,
+  },
+  {
+    path: '/pengajuan/baru/',
+    component: FormPengajuanPage,
+  },
+  {
+    path: '/pengajuan/',
+    component: FormPengajuanPage,
+  },
+  {
+    path: '/pengajuan/:fasilitasId/',
+    component: FormPengajuanPage,
+  },
+  {
+    path: '/jadwal/',
+    component: JadwalSayaPage,
+  },
+  {
+    path: '/peminjaman/:id/',
+    component: DetailPeminjamanPage,
+  },
+  {
+    path: '/peminjaman/:id/qr/',
+    component: BuktiQrPage,
+  },
+  {
+    path: '/notifikasi/',
+    component: NotifikasiPage,
+  },
+  {
+    path: '/profil/',
+    component: ProfilPage,
+  },
+  {
+    path: '/admin/pemantauan/',
+    component: AdminPemantauanPage,
+  },
+  {
+    path: '/admin/scan-qr/',
+    component: AdminScanQrPage,
   },
   {
     path: '(.*)',
